@@ -5,17 +5,50 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "nexuschat"
 version = "1.0.0"
-description = "Cross-platform high-performance LAN messenger and secure file sharing application with PostgreSQL backend."
+description = "A cross-platform LAN chat and file-sharing application with a Tkinter GUI, PostgreSQL backend, and unified CLI."
 readme = "README.md"
 requires-python = ">=3.8"
 license = { text = "MIT" }
 authors = [
     { name = "NexusChat Contributors" }
 ]
+keywords = [
+    "lan",
+    "chat",
+    "messenger",
+    "file-sharing",
+    "network-chat",
+    "tkinter",
+    "gui",
+    "postgresql",
+    "python",
+    "cli",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Environment :: X11 Applications",
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Communications :: Chat",
+]
 dependencies = [
     "psycopg2-binary>=2.9.0",
     "bcrypt>=4.0.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/farman20ali/nexuschat"
+Repository = "https://github.com/farman20ali/nexuschat"
+Issues = "https://github.com/farman20ali/nexuschat/issues"
 
 [project.scripts]
 nexuschat = "nexuschat.cli:main"
